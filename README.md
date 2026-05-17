@@ -2,7 +2,7 @@
 
 **Paper:** Indoor Accumulation of Port-Emitted PM2.5 in Tropical Residences Near the Tubarão Iron Ore Complex, Brazil: Source Apportionment and Health Risk Assessment
 
-**Autores:** J.M. Lana, I.O. Silva, C.I. Yamamoto, J.C.S. Silva, L.R. Rover, A.F.L. Godoi, T. Pauliquevis, Y.S. Tadano, R.H.M. Godoi
+**Autores:** J.M. Lana, I.O. Silva, C.I. Yamamoto, J.C.Santos-Silva, L.R. Rover, A.F.L. Godoi, T. Pauliquevis, Y.S. Tadano, R.H.M. Godoi
 
 **Versão:** v5 (maio 2026)
 
